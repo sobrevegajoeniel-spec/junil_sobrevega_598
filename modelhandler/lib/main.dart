@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:modelhandler/screen/chat_screen%20(1).dart';
+import 'package:modelhandler/screen/dashboard_screen.dart';
 import 'package:modelhandler/screen/product_screen.dart';
 import 'package:modelhandler/screen/studentlist.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -23,7 +25,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: ProductPage(),
+      home: ChatPage(username: 'cillianne'),
       debugShowCheckedModeBanner: false,
     );
   }

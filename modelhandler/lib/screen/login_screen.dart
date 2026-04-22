@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:supabase_sobrevegajoeniel/screen/signup_screen.dart';
+import 'package:modelhandler/screen/dashboard_screen.dart';
+import 'package:modelhandler/screen/signup_screen.dart';
+import '../controller/auth_controller.dart';
 
- 
+
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
 
@@ -34,7 +36,7 @@ class _LoginPageState extends State<LoginPage> {
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(
-          builder: (context) => ChatPage(username: result['user'].username),
+          builder: (context) => DashboardPage(username: result['user'].username),
         ),
       );
     } else {
@@ -157,26 +159,3 @@ class _LoginPageState extends State<LoginPage> {
     );
   }
 }
-
-class   ChatPage extends StatelessWidget {
-  final String? username;
-
-  const ChatPage({super.key, this.username});
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: Text('Welcome, $username')),
-      body: const Center(child: Text('This is the chat page')),
-    );
-  }
-}
-
-
-AuthController() {
-  
-  throw UnimplementedError();
-
-  
-}
-

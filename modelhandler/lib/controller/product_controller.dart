@@ -1,5 +1,6 @@
+import 'package:modelhandler/model/product_model.dart';
 import 'package:supabase_flutter/supabase_flutter.dart' hide User;
-import 'package:supabase_sobrevegajoeniel/model/Prouct_model.dart';
+
 
 class ProductController {
   final supabase = Supabase.instance.client;

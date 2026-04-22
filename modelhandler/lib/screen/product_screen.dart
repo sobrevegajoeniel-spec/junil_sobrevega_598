@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:supabase_sobrevegajoeniel/controller/Product_controller.dart';
-import 'package:supabase_sobrevegajoeniel/model/Prouct_model.dart';
+import 'package:modelhandler/controller/product_controller.dart';
+import 'package:modelhandler/model/product_model.dart';
+
 
 class ProductPage extends StatefulWidget {
   const ProductPage({super.key});

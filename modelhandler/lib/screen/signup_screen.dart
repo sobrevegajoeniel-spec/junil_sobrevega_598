@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:supabase_sobrevegajoeniel/screen/login_screen.dart';
+import 'package:modelhandler/controller/auth_controller.dart';
+
 
 
 class RegisterPage extends StatefulWidget {
